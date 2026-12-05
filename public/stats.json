@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T16:55:13.200Z",
-  "totalSnapshots": 1491,
+  "generatedAt": "2026-12-05T22:58:15.870Z",
+  "totalSnapshots": 1492,
   "coverageStart": "2026-05-17T22:10:53.304Z",
   "headline": {
-    "ts": "2026-12-05T16:55:13.163Z",
-    "trainsInService": 18,
-    "onTimePct": 33.3,
-    "avgDelay": 7,
-    "majorDelays": 4
+    "ts": "2026-12-05T22:58:15.840Z",
+    "trainsInService": 23,
+    "onTimePct": 34.8,
+    "avgDelay": 10.61,
+    "majorDelays": 8
   },
   "lines": [
     {
@@ -18,88 +18,88 @@
       "majorDelays": 0
     },
     {
-      "line": "WAR",
-      "avgTrainsPerSample": 2.2,
-      "onTimePct": 74.2,
-      "avgDelay": 2.45,
-      "majorDelays": 2
+      "line": "FOX",
+      "avgTrainsPerSample": 1.5,
+      "onTimePct": 75,
+      "avgDelay": 1.58,
+      "majorDelays": 0
     },
     {
-      "line": "FOX",
-      "avgTrainsPerSample": 1.4,
-      "onTimePct": 69.2,
-      "avgDelay": 1.69,
-      "majorDelays": 0
+      "line": "WAR",
+      "avgTrainsPerSample": 2.3,
+      "onTimePct": 71.9,
+      "avgDelay": 2.59,
+      "majorDelays": 2
     },
     {
       "line": "MED",
       "avgTrainsPerSample": 4.2,
       "onTimePct": 67.8,
-      "avgDelay": 4.83,
+      "avgDelay": 5.17,
       "majorDelays": 12
     },
     {
-      "line": "NOR",
-      "avgTrainsPerSample": 2.4,
-      "onTimePct": 61.3,
-      "avgDelay": 3.94,
-      "majorDelays": 3
-    },
-    {
-      "line": "WIL",
-      "avgTrainsPerSample": 2.4,
-      "onTimePct": 59.1,
-      "avgDelay": 4.41,
+      "line": "AIR",
+      "avgTrainsPerSample": 2.2,
+      "onTimePct": 60.7,
+      "avgDelay": 3.18,
       "majorDelays": 3
     },
     {
       "line": "TRE",
-      "avgTrainsPerSample": 2.8,
-      "onTimePct": 59,
-      "avgDelay": 9.36,
-      "majorDelays": 6
+      "avgTrainsPerSample": 2.6,
+      "onTimePct": 59.5,
+      "avgDelay": 6.38,
+      "majorDelays": 5
+    },
+    {
+      "line": "WIL",
+      "avgTrainsPerSample": 2.6,
+      "onTimePct": 57.1,
+      "avgDelay": 4.57,
+      "majorDelays": 3
+    },
+    {
+      "line": "NOR",
+      "avgTrainsPerSample": 2.5,
+      "onTimePct": 56.3,
+      "avgDelay": 4.06,
+      "majorDelays": 3
     },
     {
       "line": "CHW",
-      "avgTrainsPerSample": 1.9,
-      "onTimePct": 58.8,
-      "avgDelay": 7.24,
+      "avgTrainsPerSample": 1.8,
+      "onTimePct": 56.3,
+      "avgDelay": 2.94,
       "majorDelays": 1
     },
     {
-      "line": "AIR",
-      "avgTrainsPerSample": 2.4,
-      "onTimePct": 58.1,
-      "avgDelay": 2.84,
-      "majorDelays": 2
-    },
-    {
       "line": "CHE",
-      "avgTrainsPerSample": 2.2,
-      "onTimePct": 53.8,
-      "avgDelay": 6.23,
-      "majorDelays": 6
+      "avgTrainsPerSample": 2.3,
+      "onTimePct": 50,
+      "avgDelay": 7.46,
+      "majorDelays": 8
     },
     {
       "line": "PAO",
-      "avgTrainsPerSample": 3.2,
-      "onTimePct": 52.4,
-      "avgDelay": 4.4,
-      "majorDelays": 4
+      "avgTrainsPerSample": 3.3,
+      "onTimePct": 48.8,
+      "avgDelay": 4.86,
+      "majorDelays": 5
     },
     {
       "line": "LAN",
-      "avgTrainsPerSample": 3.6,
-      "onTimePct": 44.4,
-      "avgDelay": 7.28,
-      "majorDelays": 9
+      "avgTrainsPerSample": 3.7,
+      "onTimePct": 43.6,
+      "avgDelay": 7.91,
+      "majorDelays": 11
     },
     {
       "line": "WTR",
-      "avgTrainsPerSample": 2.4,
-      "onTimePct": 39.4,
-      "avgDelay": 12.85,
-      "majorDelays": 11
+      "avgTrainsPerSample": 2.3,
+      "onTimePct": 40.6,
+      "avgDelay": 10.22,
+      "majorDelays": 9
     }
   ],
   "hourly": [
@@ -177,9 +177,9 @@
     },
     {
       "hour": 12,
-      "onTimePct": 46.7,
-      "avgDelay": 3.43,
-      "samples": 1
+      "onTimePct": null,
+      "avgDelay": 0,
+      "samples": 0
     },
     {
       "hour": 13,
@@ -207,9 +207,9 @@
     },
     {
       "hour": 17,
-      "onTimePct": null,
-      "avgDelay": 0,
-      "samples": 0
+      "onTimePct": 34.8,
+      "avgDelay": 10.61,
+      "samples": 1
     },
     {
       "hour": 18,
