@@ -1,104 +1,97 @@
 {
-  "generatedAt": "2026-12-16T03:39:13.514Z",
-  "totalSnapshots": 1511,
+  "generatedAt": "2026-12-16T14:54:48.252Z",
+  "totalSnapshots": 1512,
   "coverageStart": "2026-05-17T22:10:53.304Z",
   "headline": {
-    "ts": "2026-12-16T03:39:13.480Z",
-    "trainsInService": 23,
-    "onTimePct": 60.9,
-    "avgDelay": 3.52,
-    "majorDelays": 3
+    "ts": "2026-12-16T14:54:48.231Z",
+    "trainsInService": 27,
+    "onTimePct": 51.9,
+    "avgDelay": 2.89,
+    "majorDelays": 0
   },
   "lines": [
     {
-      "line": "CYN",
-      "avgTrainsPerSample": 1,
-      "onTimePct": 100,
-      "avgDelay": 0,
-      "majorDelays": 0
+      "line": "NOR",
+      "avgTrainsPerSample": 2.8,
+      "onTimePct": 77.3,
+      "avgDelay": 6.5,
+      "majorDelays": 3
+    },
+    {
+      "line": "WIL",
+      "avgTrainsPerSample": 2.1,
+      "onTimePct": 76.5,
+      "avgDelay": 9.65,
+      "majorDelays": 3
     },
     {
       "line": "WAR",
-      "avgTrainsPerSample": 2.7,
-      "onTimePct": 70.8,
-      "avgDelay": 2.58,
-      "majorDelays": 1
-    },
-    {
-      "line": "WTR",
       "avgTrainsPerSample": 2.4,
-      "onTimePct": 68.4,
-      "avgDelay": 3.26,
-      "majorDelays": 4
+      "onTimePct": 68.2,
+      "avgDelay": 2.18,
+      "majorDelays": 0
     },
     {
       "line": "CHE",
       "avgTrainsPerSample": 1.9,
       "onTimePct": 66.7,
-      "avgDelay": 2.2,
-      "majorDelays": 1
-    },
-    {
-      "line": "NOR",
-      "avgTrainsPerSample": 3.3,
-      "onTimePct": 65.4,
-      "avgDelay": 7.19,
-      "majorDelays": 4
-    },
-    {
-      "line": "WIL",
-      "avgTrainsPerSample": 2.1,
-      "onTimePct": 64.7,
-      "avgDelay": 11.47,
-      "majorDelays": 5
+      "avgDelay": 1.8,
+      "majorDelays": 0
     },
     {
       "line": "TRE",
-      "avgTrainsPerSample": 2.9,
-      "onTimePct": 61.5,
-      "avgDelay": 6.69,
-      "majorDelays": 6
+      "avgTrainsPerSample": 2.6,
+      "onTimePct": 60.9,
+      "avgDelay": 6.87,
+      "majorDelays": 5
     },
     {
-      "line": "LAN",
-      "avgTrainsPerSample": 3.3,
-      "onTimePct": 56.7,
-      "avgDelay": 3.1,
+      "line": "WTR",
+      "avgTrainsPerSample": 2.1,
+      "onTimePct": 58.8,
+      "avgDelay": 3.35,
       "majorDelays": 3
     },
     {
       "line": "FOX",
-      "avgTrainsPerSample": 2,
-      "onTimePct": 50,
-      "avgDelay": 1.88,
+      "avgTrainsPerSample": 1.8,
+      "onTimePct": 57.1,
+      "avgDelay": 1.86,
       "majorDelays": 0
     },
     {
-      "line": "PAO",
-      "avgTrainsPerSample": 3.3,
-      "onTimePct": 46.2,
-      "avgDelay": 4.46,
-      "majorDelays": 4
+      "line": "LAN",
+      "avgTrainsPerSample": 2.8,
+      "onTimePct": 56,
+      "avgDelay": 3.16,
+      "majorDelays": 3
     },
     {
-      "line": "AIR",
-      "avgTrainsPerSample": 2.3,
-      "onTimePct": 42.9,
-      "avgDelay": 5.43,
-      "majorDelays": 4
+      "line": "PAO",
+      "avgTrainsPerSample": 3,
+      "onTimePct": 50,
+      "avgDelay": 4.04,
+      "majorDelays": 3
     },
     {
       "line": "MED",
-      "avgTrainsPerSample": 1.9,
-      "onTimePct": 41.2,
-      "avgDelay": 8.41,
+      "avgTrainsPerSample": 1.8,
+      "onTimePct": 43.8,
+      "avgDelay": 8.69,
       "majorDelays": 5
     },
     {
+      "line": "AIR",
+      "avgTrainsPerSample": 2.7,
+      "onTimePct": 41.7,
+      "avgDelay": 5.33,
+      "majorDelays": 4
+    },
+    {
       "line": "CHW",
-      "avgTrainsPerSample": 1.6,
-      "onTimePct": 27.3,
-      "avgDelay": 6.09,
+      "avgTrainsPerSample": 1.4,
+      "onTimePct": 30,
+      "avgDelay": 5.8,
       "majorDelays": 1
     }
   ],
@@ -117,9 +110,9 @@
     },
     {
       "hour": 2,
-      "onTimePct": 50,
-      "avgDelay": 5.5,
-      "samples": 1
+      "onTimePct": null,
+      "avgDelay": 0,
+      "samples": 0
     },
     {
       "hour": 3,
@@ -159,9 +152,9 @@
     },
     {
       "hour": 9,
-      "onTimePct": null,
-      "avgDelay": 0,
-      "samples": 0
+      "onTimePct": 51.9,
+      "avgDelay": 2.89,
+      "samples": 1
     },
     {
       "hour": 10,
