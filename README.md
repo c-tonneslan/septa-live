@@ -59,7 +59,7 @@ A few things I ran into that made me write more careful code than I'd planned:
 ```
 npm install
 npm run dev       # http://localhost:3000
-npm run test      # Vitest, 22 tests on the data layer
+npm run test      # Vitest, 59 tests (data layer, routing, prefs, share state)
 npm run typecheck # tsc --noEmit
 ```
 
