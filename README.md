@@ -85,3 +85,7 @@ The `/stats` page fetches stats.json from the data branch via `raw.githubusercon
 ## Why I built this
 
 The official SEPTA app is a list of departures and the agency's website is a static schedule PDF. Neither lets you see the system actually move. This started as a companion to [civic-philly](https://github.com/c-tonneslan/civic-philly) (which tracks SEPTA capital projects as static budget data) and grew into the live-operations half of that story: which trains are running, which are late, what alerts are out, and over time how reliable each line actually is.
+
+## License
+
+MIT
