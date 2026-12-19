@@ -11,7 +11,7 @@ A real-time map of every SEPTA train, trolley, and bus in service right now, wit
 - **Live map.** Every Regional Rail train at its real lat/lon (TrainView, 15s). Every in-service trolley, NHSL car, and bus (TransitViewAll, 15s). Color-coded by line, with delay rings (3+ min red, 10+ min pulsing).
 - **Real geometry.** Every line's polyline traces SEPTA's actual track or street, not station-to-station diagonals. Stops come from the same trip as the shape so they always sit on the line.
 - **Click anything for detail.** Stations show next arrivals (RR). Trains/vehicles show current stop, next stop, destination, delay. Selecting any vehicle dims every other line so its route pops.
-- **Trip planner.** Two RR station pickers, returns the next six departures with line color, scheduled times, and transfer info if it's not direct (NextToArrive).
+- **Trip planner.** Pick any two of the ~7,700 rail, subway, trolley, NHSL, or bus stops and it runs a Dijkstra search in the browser over `public/network.json` (173 routes plus ~31,000 walking transfers between stops within 400m). Returns the legs, transfer count, and total time drawn on the map. Times are estimates from per-mode average speeds plus walk time, not live timetables, since SEPTA's public feeds don't expose schedule lookups for non-RR routing.
 - **Smooth animation.** Vehicles interpolate between polls so they glide along their last-known heading instead of jumping every 15s. One RAF loop processes every active tween, parks itself when idle.
 - **Mobile bottom sheet.** On phones the sidebar floats over the map with three states (peek/half/full). Auto-pops to half when you select anything so the detail panel isn't trapped at 64px.
 - **Live alerts banner.** SEPTA service alerts rotate; expanding shows them all plus current elevator outages from the accessibility feed.
@@ -30,7 +30,7 @@ Next.js 16 (App Router, Turbopack) on Vercel. TypeScript, Tailwind CSS v4, Leafl
 | `TrainView` | RR train positions + delay in minutes | 15s |
 | `TransitViewAll` | Every in-service trolley, NHSL car, and bus | 15s |
 | `Arrivals` | Next N RR departures from a station | 20s on click |
-| `NextToArrive` | Direct + transfer trips between two stations | 30s on submit |
+| `NextToArrive` | Direct + transfer RR trips between two stations (proxied at `/api/next-to-arrive`; the current trip planner uses the local router instead) | 30s |
 | `Alerts` | System service alerts per route | 60s |
 | `elevator` | Out-of-service elevators + alternate paths | 5min |
 
@@ -69,7 +69,7 @@ To regenerate the GTFS-derived data (run when SEPTA pushes a schedule change):
 python3 scripts/gen-gtfs.py > src/data/generated.ts
 ```
 
-This downloads https://www3.septa.org/developer/gtfs_public.zip, parses both inner feeds (rail + bus), and writes `src/data/generated.ts` (lines + stations + shapes) plus `public/bus-routes.json` (full bus route shape and stops payload). ~4 seconds end-to-end.
+This downloads https://www3.septa.org/developer/gtfs_public.zip, parses both inner feeds (rail + bus), and writes `src/data/generated.ts` (lines + stations + shapes), `public/bus-routes.json` (full bus route shape and stops payload), and `public/network.json` (the stop/route/transfer graph the trip planner routes over). ~4 seconds end-to-end.
 
 ## Reliability tracking
 

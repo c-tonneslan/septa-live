@@ -22,7 +22,7 @@ Body:
 
 > The official SEPTA app shows you a list of departures from one stop. Their website is a static schedule PDF. Neither one lets you actually see the system working.
 >
-> Made [septa-live.vercel.app](https://septa-live.vercel.app) over the last month or so. Every Regional Rail train, every in-service trolley/NHSL/bus shows up at its real position, color-coded by line, delay rings if it's running late, updates every 15 seconds. Click any vehicle for stop info, click any station for next arrivals. There's a trip planner for the RR too.
+> Made [septa-live.vercel.app](https://septa-live.vercel.app) over the last month or so. Every Regional Rail train, every in-service trolley/NHSL/bus shows up at its real position, color-coded by line, delay rings if it's running late, updates every 15 seconds. Click any vehicle for stop info, click any station for next arrivals. There's also a trip planner that routes between any two of the ~7,700 stops across rail, trolley, NHSL, and bus.
 >
 > A few things that surprised me building it:
 > - SEPTA spells "Chestnut Hill East" three different ways in one API response
@@ -46,7 +46,7 @@ Title: `Live map of every train and bus (with delay info)`
 
 Body: shorter than r/philadelphia. r/SEPTA is smaller and more technical about the system.
 
-> Built [septa-live.vercel.app](https://septa-live.vercel.app). Real-time positions for every Regional Rail train, trolley, NHSL, and bus. Color-coded by line, delay rings (3+ red, 10+ pulsing). Trip planner uses NextToArrive.
+> Built [septa-live.vercel.app](https://septa-live.vercel.app). Real-time positions for every Regional Rail train, trolley, NHSL, and bus. Color-coded by line, delay rings (3+ red, 10+ pulsing). Trip planner is a Dijkstra router over ~7,700 stops and walking transfers.
 >
 > BSL and MFL show up as shapes only because SEPTA doesn't publish realtime positions for them on any public endpoint (TrainView is RR-only, TransitViewAll skips subway). Open to ideas if anyone knows how to get those positions.
 >
